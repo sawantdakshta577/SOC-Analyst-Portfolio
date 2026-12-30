@@ -1,0 +1,36 @@
+# Wazuh Investigation – Failed Login Events
+
+## 1. Objective
+To review failed login-related security events using the Wazuh dashboard and understand the information available for alert investigation.
+
+## 2. Tool Used
+- Wazuh SIEM
+
+## 3. Investigation Steps
+1. Accessed the Wazuh dashboard.
+2. Reviewed the available security events.
+3. Located failed login-related events.
+4. Examined the event timestamps and available user-related details.
+5. Reviewed the event information to understand the reported activity.
+
+## 4. Observations
+- Event type: Failed login
+- Source: Wazuh dashboard
+- Timestamp: [Add an observed timestamp, if available]
+- Username: [Use a sanitised value or omit]
+- Source IP: [Use a sanitised value or omit]
+- Number of events: [Add the actual number, if known]
+
+## 5. Analysis
+Failed login events may occur because of incorrect passwords, user error, misconfigured applications or potentially suspicious authentication activity.
+
+A failed login event alone does not confirm an attack. Additional context is required.
+
+## 6. Conclusion
+The review provided practical experience in identifying and examining failed login-related events in a SIEM dashboard.
+
+## 7. Recommended Follow-up
+- Check whether multiple failures occurred for the same account.
+- Review whether successful logins followed the failures.
+- Correlate events with other available security logs.
+- Escalate suspicious patterns for further investigation.
