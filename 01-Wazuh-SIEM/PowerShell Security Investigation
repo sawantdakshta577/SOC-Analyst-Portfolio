@@ -1,0 +1,40 @@
+# PowerShell Security Investigation
+
+## Project Overview
+This project documents my hands-on practice using PowerShell
+to retrieve and examine Windows system and security information.
+
+## Tools Used
+- Windows PowerShell
+- Windows operating system
+
+## Activities Performed
+- Executed PowerShell commands.
+- Examined command outputs.
+- Retrieved Windows event information.
+- Explored system and process information.
+- Used command-line tools to understand Windows activity.
+
+## Commands Practised
+
+### 1. Retrieve Failed Login Events
+Get-WinEvent -FilterHashtable @{LogName='Security';Id=4625} -MaxEvents 20
+
+### 2. Retrieve Successful Login Events
+Get-WinEvent -FilterHashtable @{LogName='Security';Id=4624} -MaxEvents 20
+
+### 3. View Running Processes
+Get-Process
+
+### 4. View Network Connections
+Get-NetTCPConnection
+
+## Key Learnings
+- Understanding PowerShell command execution.
+- Retrieving Windows event information.
+- Examining system processes and network connections.
+- Understanding how PowerShell supports security investigations.
+
+## Conclusion
+This practice improved my familiarity with PowerShell
+and its use in basic Windows security investigations.
