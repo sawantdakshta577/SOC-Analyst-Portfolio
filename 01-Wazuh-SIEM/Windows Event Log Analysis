@@ -1,0 +1,33 @@
+# Windows Event Log Analysis
+
+## Project Overview
+This project documents my hands-on practice analysing
+Windows Security Event Logs using Windows Event Viewer.
+
+## Tools Used
+- Windows Event Viewer
+- Windows Security Logs
+
+## Activities Performed
+- Accessed Windows Event Viewer.
+- Reviewed Windows Security logs.
+- Analysed authentication-related events.
+- Examined event IDs, timestamps and event descriptions.
+- Used event information to understand Windows security activity.
+
+## Important Event IDs Studied
+- 4624 – Successful logon
+- 4625 – Failed logon
+- 4634 – Logoff
+- 4648 – Logon using explicit credentials
+- 4672 – Special privileges assigned to a new logon
+
+## Key Learnings
+- Understanding Windows Security Event Logs.
+- Identifying successful and failed authentication events.
+- Interpreting event IDs and timestamps.
+- Understanding how Windows logs support SOC investigations.
+
+## Conclusion
+This practice improved my understanding of Windows
+authentication events and basic security log analysis.
